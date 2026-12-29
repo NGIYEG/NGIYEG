@@ -11,8 +11,8 @@ Explore my projects in my [portfolio](https://github.com/NGIYEG/george_portfolio
 ### 🛠️ Tools
 
 - Language: SQL, Python
-- Database: MySQL,SQL SERVER
-- Visualization: Power BI
+- Database: MySQL,SQL Server
+- Visualization: Power Bi
 - Spreadsheet: Excel, Google Sheets
 - Data Preparation: Alteryx Designer
 
