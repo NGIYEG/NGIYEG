@@ -1,6 +1,6 @@
 ## 🙋🏻‍♂️ Introducing Myself
 
-<img width="2000" height="600" alt="Profile banner" src="./George%20Ngiye%20Minimalist%20Workspace%20Banner.png" />
+<img width="2000" height="600" alt="Profile banner" src="./image.png" />
 
 Hello, I'm George! A data analyst with a background in computer science. I combine SQL and analytics with an understanding of how the numbers behind a business actually work.
 
