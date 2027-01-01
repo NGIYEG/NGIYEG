@@ -6,7 +6,7 @@ Hello, I'm George! A data analyst with a background in computer science. I combi
 
 ### 📚 Projects
 
-Explore my projects in my [portfolio](https://github.com/NGIYEG/my_portfolio/blob/a9459af811b5f12dec3182eea7e336ded3bf8cc7/README.md).
+Explore my projects in my [portfolio](https://github.com/NGIYEG/my_portfolio/blob/main/README.md).
 
 ### 🛠️ Tools
 
